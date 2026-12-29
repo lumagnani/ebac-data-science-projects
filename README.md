@@ -29,7 +29,8 @@ Cada pasta tem um README próprio, com o problema, os resultados, os gráficos e
 
 ---
 
-## Por onde começar
+## Projetos em destaque
+Se você tem pouco tempo, comece por estes quatro:
 
 - **[08 — SQL e Dashboard de E-commerce](08_SQL_Dashboard_Ecommerce/):** o fluxo completo de análise, do banco de dados ao dashboard.
 - **[09 — Doenças Cardiovasculares](09_DoencasCardiovasculares/):** modelo de classificação com decisões justificadas pelo contexto do problema.
