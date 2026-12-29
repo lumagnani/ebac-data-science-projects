@@ -37,6 +37,8 @@ Se você tem pouco tempo, comece por estes quatro:
 - **[13 — Detecção de Incêndios](13_DeteccaoIncendios/):** investigação de um resultado bom demais para ser verdade.
 - **[04 — Análise de Churn](04_AnaliseChurn/):** tratamento de dados e recomendações de negócio.
 
+**Dashboard do projeto 08, feito no Power BI:**
+
 ![Dashboard de e-commerce no Power BI](08_SQL_Dashboard_Ecommerce/images/dashboard.png)
 
 ---
