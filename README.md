@@ -1,4 +1,4 @@
-# 📚 Projetos de Ciência de Dados — EBAC
+# Projetos de Ciência de Dados — EBAC
 
 Projetos desenvolvidos durante a minha formação em Ciência de Dados na **EBAC** (Escola Britânica de Artes Criativas e Tecnologia). O repositório acompanha a evolução do curso: começa em lógica de programação, passa por análise de dados, SQL e Power BI, e chega a modelos de machine learning supervisionados e não supervisionados.
 
@@ -6,7 +6,7 @@ Cada pasta tem um README próprio, com o problema, os resultados, os gráficos e
 
 ---
 
-## 🗂️ Projetos
+## Projetos
 
 | # | Projeto | O que foi feito | Principal resultado |
 |---|---|---|---|
@@ -29,7 +29,7 @@ Cada pasta tem um README próprio, com o problema, os resultados, os gráficos e
 
 ---
 
-## ⭐ Por onde começar
+## Por onde começar
 
 - **[08 — SQL e Dashboard de E-commerce](08_SQL_Dashboard_Ecommerce/):** o fluxo completo de análise, do banco de dados ao dashboard.
 - **[09 — Doenças Cardiovasculares](09_DoencasCardiovasculares/):** modelo de classificação com decisões justificadas pelo contexto do problema.
@@ -40,7 +40,7 @@ Cada pasta tem um README próprio, com o problema, os resultados, os gráficos e
 
 ---
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 | Área | Ferramentas |
 |---|---|
@@ -53,7 +53,7 @@ Cada pasta tem um README próprio, com o problema, os resultados, os gráficos e
 
 ---
 
-## ▶️ Como executar
+## Como executar
 
 ```bash
 git clone https://github.com/lumagnani/ebac-data-science-projects.git
@@ -66,7 +66,7 @@ Abra a pasta `notebook` do projeto desejado e execute as células em ordem. Os d
 
 ---
 
-## 📂 Organização
+## Organização
 
 Os projetos seguem a mesma estrutura, com as pastas que se aplicam a cada um:
 
@@ -83,7 +83,7 @@ As bases de dados foram fornecidas pela EBAC para fins de estudo, exceto as dos 
 
 ---
 
-## 👩‍💻 Autora
+## Autora
 
 **Luiza Magnani** — [github.com/lumagnani](https://github.com/lumagnani)
 
