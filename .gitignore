@@ -1,0 +1,11 @@
+# Arquivos temporarios do Jupyter e do Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Versoes antigas dos notebooks, guardadas so no computador
+_antigos/

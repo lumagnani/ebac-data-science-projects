@@ -1,0 +1,27 @@
+{
+  "name": "Games Dark",
+  "dataColors": ["#7C4DFF", "#00E5A0", "#00B8FF", "#FF4D8D", "#FFC857", "#FF7A45", "#B39DFF", "#5CE1E6", "#9AA0B4", "#C6FF4D"],
+  "background": "#FFFFFF",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#7C4DFF",
+  "textClasses": {
+    "label": {"color": "#FFFFFF", "fontFace": "Segoe UI"},
+    "callout": {"color": "#FFFFFF", "fontFace": "Segoe UI"},
+    "title": {"color": "#FFFFFF", "fontFace": "Segoe UI Semibold"},
+    "header": {"color": "#FFFFFF", "fontFace": "Segoe UI Semibold"}
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#12121C"}}, "transparency": 0}]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#1E1E2E"}}, "transparency": 0}],
+        "title": [{"show": true, "fontColor": {"solid": {"color": "#FFFFFF"}}, "fontSize": 14}],
+        "border": [{"show": true, "color": {"solid": {"color": "#7C4DFF"}}, "radius": 8}]
+      }
+    }
+  }
+}
